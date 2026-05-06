@@ -141,6 +141,29 @@ nav {
   display: block;
 }
 
+/* CAT BIRTHDAY */
+.cat-birthday {
+  max-width: 560px;
+  margin: 3rem auto 0;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.cat-birthday img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  display: block;
+}
+
+.cat-birthday figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
 /* FEATURES */
 .features {
   display: grid;
