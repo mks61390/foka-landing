@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration of a cat eating a birthday cake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ec"/>
+      <stop offset="1" stop-color="#ffe2c2"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff3a8"/>
+      <stop offset="0.6" stop-color="#ffb73a"/>
+      <stop offset="1" stop-color="#ff6a3d"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="600" height="400" fill="url(#bg)"/>
+
+  <!-- table -->
+  <rect x="0" y="320" width="600" height="80" fill="#d9b48a"/>
+  <rect x="0" y="320" width="600" height="6" fill="#b8895d"/>
+
+  <!-- confetti -->
+  <g opacity="0.85">
+    <rect x="60"  y="40"  width="8" height="14" fill="#4f46e5" transform="rotate(15 64 47)"/>
+    <rect x="520" y="60"  width="8" height="14" fill="#ef4444" transform="rotate(-20 524 67)"/>
+    <rect x="120" y="90"  width="8" height="14" fill="#10b981" transform="rotate(35 124 97)"/>
+    <rect x="470" y="130" width="8" height="14" fill="#f59e0b" transform="rotate(-10 474 137)"/>
+    <rect x="80"  y="180" width="8" height="14" fill="#ec4899" transform="rotate(50 84 187)"/>
+    <circle cx="560" cy="200" r="4" fill="#4f46e5"/>
+    <circle cx="40"  cy="260" r="4" fill="#ef4444"/>
+    <circle cx="300" cy="50"  r="4" fill="#10b981"/>
+  </g>
+
+  <!-- cat body -->
+  <ellipse cx="180" cy="290" rx="90" ry="55" fill="#f4a261"/>
+  <!-- tail -->
+  <path d="M95 295 Q40 280 55 230 Q70 215 85 235 Q75 270 110 285 Z" fill="#f4a261"/>
+
+  <!-- cat head -->
+  <circle cx="180" cy="210" r="62" fill="#f4a261"/>
+  <!-- ears -->
+  <polygon points="130,170 138,118 168,158" fill="#f4a261"/>
+  <polygon points="232,170 224,118 194,158" fill="#f4a261"/>
+  <polygon points="138,158 144,134 160,154" fill="#ffc4a3"/>
+  <polygon points="222,158 216,134 200,154" fill="#ffc4a3"/>
+  <!-- stripes -->
+  <path d="M150 165 Q160 175 170 165" stroke="#d98641" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M190 165 Q200 175 210 165" stroke="#d98641" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M125 230 Q140 234 130 250" stroke="#d98641" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M235 230 Q220 234 230 250" stroke="#d98641" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- eyes (closed, happy) -->
+  <path d="M152 208 Q160 200 168 208" stroke="#2b2118" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M192 208 Q200 200 208 208" stroke="#2b2118" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <circle cx="148" cy="228" r="6" fill="#ffb3a0" opacity="0.6"/>
+  <circle cx="212" cy="228" r="6" fill="#ffb3a0" opacity="0.6"/>
+  <!-- nose -->
+  <path d="M175 228 L185 228 L180 235 Z" fill="#3b2a1e"/>
+  <!-- mouth licking cake -->
+  <path d="M180 235 Q180 250 172 252" stroke="#3b2a1e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M180 235 Q180 250 188 252" stroke="#3b2a1e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- tiny pink tongue reaching down -->
+  <path d="M178 250 Q180 265 184 268 Q188 265 186 250 Z" fill="#ff7a8a"/>
+  <!-- whiskers -->
+  <line x1="120" y1="232" x2="148" y2="234" stroke="#3b2a1e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="120" y1="244" x2="148" y2="240" stroke="#3b2a1e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="240" y1="232" x2="212" y2="234" stroke="#3b2a1e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="240" y1="244" x2="212" y2="240" stroke="#3b2a1e" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- paw on plate -->
+  <ellipse cx="248" cy="305" rx="22" ry="14" fill="#f4a261"/>
+  <ellipse cx="248" cy="307" rx="14" ry="8" fill="#ffc4a3"/>
+
+  <!-- party hat -->
+  <polygon points="180,118 158,60 202,60" fill="#4f46e5"/>
+  <polygon points="180,118 168,82 192,82" fill="#7c74ee" opacity="0.6"/>
+  <circle cx="180" cy="58" r="6" fill="#fff3a8"/>
+  <circle cx="180" cy="118" r="4" fill="#fff3a8"/>
+
+  <!-- plate -->
+  <ellipse cx="380" cy="320" rx="130" ry="14" fill="#ffffff"/>
+  <ellipse cx="380" cy="318" rx="120" ry="10" fill="#f1f1ee"/>
+
+  <!-- cake base -->
+  <rect x="310" y="250" width="140" height="68" rx="4" fill="#fbe2c1"/>
+  <rect x="310" y="250" width="140" height="14" fill="#f7c98a"/>
+  <!-- cake bite taken out (cat side) -->
+  <path d="M310 258 Q330 272 310 290 Z" fill="url(#bg)"/>
+  <path d="M310 290 Q325 300 310 318 Z" fill="url(#bg)"/>
+  <!-- frosting drips -->
+  <path d="M310 264 Q322 270 334 264 Q346 272 358 264 Q370 272 382 264 Q394 272 406 264 Q418 272 430 264 Q442 272 450 264 L450 252 L310 252 Z" fill="#ffd1dc"/>
+  <!-- sprinkles -->
+  <rect x="330" y="280" width="6" height="2" fill="#ef4444" transform="rotate(20 333 281)"/>
+  <rect x="360" y="295" width="6" height="2" fill="#10b981" transform="rotate(-15 363 296)"/>
+  <rect x="400" y="282" width="6" height="2" fill="#4f46e5" transform="rotate(40 403 283)"/>
+  <rect x="425" y="300" width="6" height="2" fill="#f59e0b" transform="rotate(-30 428 301)"/>
+  <rect x="380" y="270" width="6" height="2" fill="#ec4899" transform="rotate(10 383 271)"/>
+
+  <!-- candle -->
+  <rect x="376" y="222" width="8" height="32" fill="#fff" stroke="#e2e2e2" stroke-width="1"/>
+  <rect x="376" y="232" width="8" height="3" fill="#ec4899"/>
+  <rect x="376" y="244" width="8" height="3" fill="#ec4899"/>
+  <!-- wick -->
+  <line x1="380" y1="222" x2="380" y2="216" stroke="#3b2a1e" stroke-width="1.5"/>
+  <!-- flame -->
+  <path d="M380 198 Q372 210 380 220 Q388 210 380 198 Z" fill="url(#flame)"/>
+
+  <!-- happy birthday banner -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="700" text-anchor="middle">
+    <text x="300" y="48" font-size="28" fill="#4f46e5">Happy Birthday!</text>
+  </g>
+</svg>
